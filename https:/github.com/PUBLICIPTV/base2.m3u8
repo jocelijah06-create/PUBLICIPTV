@@ -387,7 +387,7 @@ http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 #EXTINF:-1 tvg-chno="123" tvg-id="PBS.KIDS.HD.us2" tvg-name="PBS Kids" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s101364_dark_360w_270h.png" group-title="TV",PBS Kids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 
-#EXTINF:-1 tvg-id="PBSKVCR.us" tvg-name="PBS KVCR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/89/PBS_logo_2009.svg" group-title="education",PBS KVCR
+#EXTINF:-1 tvg-id="PBSKVCR.us" tvg-name="PBS KVCR" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/PBS_%282002%29_%28White_Print%29.svg/960px-PBS_%282002%29_%28White_Print%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" group-title="education",PBS KVCR
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/kvcr/live/ch2/video.m3u8
 
 #EXTINF:-1 tvg-chno="124" tvg-id="Positiv.TV.us2" tvg-name="Positiv TV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s34169_dark_360w_270h.png" group-title="TV",Positiv TV
