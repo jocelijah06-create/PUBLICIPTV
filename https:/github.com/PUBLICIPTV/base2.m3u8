@@ -161,7 +161,7 @@ http://212.5.144.156:8080/discovery/index.m3u8
 https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
 
 #EXTINF:-1 tvg-chno="52" tvg-id="Disney.Channel.HD.us2" tvg-name="Disney Channel" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10171_dark_360w_270h.png" group-title="TV",Disney Channel
-http://212.5.144.156:8080/disney/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
 
 #EXTINF:-1 tvg-chno="53" tvg-id="Disney.Junior.HD.us2" tvg-name="Disney Junior" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s74796_dark_360w_270h.png" group-title="TV",Disney Junior
 https://tvsen5.aynaott.com/disney/index.m3u8
