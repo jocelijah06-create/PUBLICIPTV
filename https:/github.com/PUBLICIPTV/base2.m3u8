@@ -166,6 +166,9 @@ http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
 #EXTINF:-1 tvg-chno="53" tvg-id="Disney.Junior.HD.us2" tvg-name="Disney Junior" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s74796_dark_360w_270h.png" group-title="TV",Disney Junior
 https://tvsen5.aynaott.com/disney/index.m3u8
 
+#EXTINF:-1 tvg-id="DisneyXD HD.us2" tvg-name="Disney XD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg" group-title="TV",Disney XD
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+
 #EXTINF:-1 tvg-chno="54" tvg-id="DMAX.uk" tvg-name="DMAX" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s83581_dark_360w_270h.png" group-title="TV",DMAX
 http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 
