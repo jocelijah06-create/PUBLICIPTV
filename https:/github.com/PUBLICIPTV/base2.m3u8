@@ -367,7 +367,7 @@ https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 https://tvsen5.aynaott.com/nickjr/index.m3u8
 
 #EXTINF:-1 tvg-chno="117" tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11006_dark_360w_270h.png" group-title="TV",Nickelodeon
-http://preview.fubo.tv/NIKHD/1.m3u8
+http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
 
 #EXTINF:-1 tvg-chno="118" tvg-id="Nicktoons.us2" tvg-name="Nicktoons" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s30420_dark_360w_270h.png" group-title="TV",Nicktoons
 http://edge02.cdn.omxx.net/live/en/us/unit/nicktoons/index.m3u8
