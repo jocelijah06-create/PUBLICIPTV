@@ -373,7 +373,7 @@ https://tvsen5.aynaott.com/nickjr/index.m3u8
 http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
 
 #EXTINF:-1 tvg-chno="118" tvg-id="Nicktoons.us2" tvg-name="Nicktoons" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s30420_dark_360w_270h.png" group-title="TV",Nicktoons
-http://41.205.93.154/NICKTOONS/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/nicktoons/index.m3u8
 #EXTINF:-1 tvg-chno="119" tvg-id="One.America.News.Network.HD.us2" tvg-name="One America News" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s83953_dark_360w_270h.png" group-title="TV",One America News
 https://a-cdn.klowdtv.com/live1/oan_720p/chunks.m3u8
 
