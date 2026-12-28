@@ -161,7 +161,7 @@ http://212.5.144.156:8080/discovery/index.m3u8
 https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
 
 #EXTINF:-1 tvg-chno="52" tvg-id="Disney.Channel.HD.us2" tvg-name="Disney Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/2025_Disney_Channel_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="TV",Disney Channel
-http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
+http://212.5.144.156/disney/index.m3u8
 
 #EXTINF:-1 tvg-chno="53" tvg-id="Disney.Junior.HD.us2" tvg-name="Disney Junior" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/480c6afd-a6cb-4530-8f77-d2ee1f4052a6/djlskma-558c3e3c-037e-405a-bd7a-add33ba99008.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi80ODBjNmFmZC1hNmNiLTQ1MzAtOGY3Ny1kMmVlMWY0MDUyYTYvZGpsc2ttYS01NThjM2UzYy0wMzdlLTQwNWEtYmQ3YS1hZGQzM2JhOTkwMDgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.pIvo0E7TOMlUz8DwYhXrH_EuYWGwIn5YNzfx2AVfDxI" group-title="TV",Disney Junior
 https://tvsen5.aynaott.com/disney/index.m3u8
