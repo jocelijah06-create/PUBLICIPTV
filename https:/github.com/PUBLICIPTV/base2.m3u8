@@ -482,6 +482,9 @@ https://db691j6te7mt4.cloudfront.net/out/v1/f65bdb9d5ac1498ba700027b5ca8a383/ind
 #EXTINF:-1 tvg-chno="154" tvg-id="TLC.HD.(US).us2" tvg-name="TLC" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s122757_dark_360w_270h.png" group-title="TV",TLC
 https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8
 
+#EXTINF:-1 tvg-id="TeenNick.us" tvg-name="TeenNick" tvg-logo="https://commons.wikimedia.org/wiki/File:TeenNick_2019_logo.svg" group-title="TV" TeenNick
+http://tvsen7.aynascope.net/teennick/index.m3u8
+
 #EXTINF:-1 tvg-chno="155" tvg-id="TNT.HD.us2" tvg-name="TNT" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11164_dark_360w_270h.png" group-title="TV",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
 
