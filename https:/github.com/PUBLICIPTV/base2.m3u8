@@ -161,7 +161,7 @@ https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
 https://sxcce.dpdns.org/live/31962.m3u8
 
 #EXTINF:-1 tvg-chno="53" tvg-id="Disney.Junior.HD.us2" tvg-name="Disney Junior" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/480c6afd-a6cb-4530-8f77-d2ee1f4052a6/djlskma-558c3e3c-037e-405a-bd7a-add33ba99008.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi80ODBjNmFmZC1hNmNiLTQ1MzAtOGY3Ny1kMmVlMWY0MDUyYTYvZGpsc2ttYS01NThjM2UzYy0wMzdlLTQwNWEtYmQ3YS1hZGQzM2JhOTkwMDgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.pIvo0E7TOMlUz8DwYhXrH_EuYWGwIn5YNzfx2AVfDxI" group-title="TV",Disney Junior
-https://tvsen5.aynaott.com/disney/index.m3u8
+https://sxcce.dpdns.org/live/31963.m3u8
 
 #EXTINF:-1 tvg-chno="54" tvg-id="DMAX.uk" tvg-name="DMAX" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s83581_dark_360w_270h.png" group-title="TV",DMAX
 http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
@@ -361,7 +361,7 @@ http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 
 #EXTINF:-1 tvg-chno="116" tvg-id="Nick.Jr.HD.us2" tvg-name="Nick Jr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Nick_Jr._logo_2023_%28outline%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="TV",Nick Jr
-https://tvsen5.aynaott.com/nickjr/index.m3u8
+https://sxcce.dpdns.org/live/31950.m3u8
 
 #EXTINF:-1 tvg-chno="117" tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon" tvg-logo=https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/nickelodeon_2023_logo_6.png" group-title="TV",Nickelodeon
 http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
