@@ -364,7 +364,7 @@ https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 https://sxcce.dpdns.org/live/31950.m3u8
 
 #EXTINF:-1 tvg-chno="117" tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon" tvg-logo=https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/nickelodeon_2023_logo_6.png" group-title="TV",Nickelodeon
-http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
+https://sxcce.dpdns.org/live/31954.m3u8
 
 #EXTINF:-1 tvg-chno="118" tvg-id="Nicktoons.us2" tvg-name="Nicktoons" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/91735fb9-c86d-439b-896c-b10632bd7fb6/dhsmmbl-274ad4d8-a426-4aca-847a-0a8474579b8a.png/v1/fit/w_750,h_620/nicktoons_logo_2024_presents_perfect_by_yihen07_dhsmmbl-375w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTA1OSIsInBhdGgiOiIvZi85MTczNWZiOS1jODZkLTQzOWItODk2Yy1iMTA2MzJiZDdmYjYvZGhzbW1ibC0yNzRhZDRkOC1hNDI2LTRhY2EtODQ3YS0wYTg0NzQ1NzliOGEucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.XGa1e--GgSbuhq0Cm8uFfWhEsmefLsXdDLZLFaVBJMU" group-title="TV",Nicktoons
 http://41.205.93.154/NICKTOONS/index.m3u8
